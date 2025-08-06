@@ -1,0 +1,35 @@
+.NavBar {
+    background-color: #d4b483;
+    border-bottom: 3px double #a17c50;
+    padding: 10px 0;
+    font-family: 'Garamond', 'Times New Roman', serif;
+    text-align: center;
+    box-shadow: 0 3px 6px rgba(60, 40, 20, 0.2);
+}
+
+.navbar-links {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar-links li {
+    display: inline-block;
+    margin: 0 20px;
+}
+
+.navbar-links a {
+    color: #3e2a14;
+    text-decoration: none;
+    font-size: 40px;
+    font-weight: bold;
+    padding: 5px 10px;
+    border-radius: 4px;
+    transition: all 0.2s ease-in-out;
+}
+
+.navbar-links a:hover {
+    background-color: #c1a87d;
+    text-decoration: underline;
+    transform: scale(1.05);
+}

@@ -1,0 +1,86 @@
+.Card {
+    background-color: #fdf6e3;
+    border: 2px solid #c1a87d;
+    border-radius: 8px;
+    padding: 20px;
+    margin: 20px;
+    width: 650px;
+    box-shadow: 4px 4px 8px rgba(60, 40, 20, 0.3);
+    font-family: 'Garamond', 'Times New Roman', serif;
+    text-align: center;
+    position: relative;
+    transition: transform 0.2s ease;
+}
+
+.Card:hover {
+    transform: translateY(-5px);
+}
+
+.name {
+    font-size: 35px;
+    color: #5b3a1e;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.url {
+    font-size: 30px;
+    color: #7c5e3c;
+    font-style: italic;
+    margin-bottom: 8px;
+}
+
+.description {
+    font-size: 25px;
+    color: #4b3b28;
+    line-height: 1.4;
+    margin-bottom: 12px;
+}
+
+.detail-image {
+    max-width: 100%;
+    height: auto;
+    border: 3px solid #c1a87d;
+    border-radius: 5px;
+    margin-bottom: 15px;
+    filter: sepia(20%) contrast(90%);
+}
+
+.btn-container {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 20px;
+}
+
+.moreButton {
+    position: absolute;
+    right: 0;
+    width: 30px;
+    cursor: pointer;
+    transition: opacity 0.2s ease;
+}
+
+.moreButton:hover {
+    background-color:  #a17c5053;
+    border-radius: 10px;
+}
+
+.explore-btn {
+    background-color: #d4b483;
+    border: 2px solid #a17c50;
+    color: #3e2a14;
+    font-size: 30px;
+    padding: 8px 16px;
+    z-index: 1;
+    font-family: 'Garamond', 'Times New Roman', serif;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.explore-btn:hover {
+    background-color: #c1a87d;
+    transform: scale(1.05);
+}
